@@ -59,10 +59,10 @@
 
 ### 🌅 Daily Quest
 
-#### Current Quest: Optimizing the Data Streams
+#### Current Quest: Refactoring the Legacy Temple
 
 ### 📅 Weekly Quest
-#### Current Mission: DevOps Pipeline Challenge
+#### Current Mission: Code Quality Crusade
 
 ### 🌙 Monthly Raid
 #### Frost Phoenix: System Resurrection
