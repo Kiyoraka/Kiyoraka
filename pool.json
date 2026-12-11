@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "lastUpdateDate": "2026-12-10",
-  "totalCommits": 41085,
+  "lastUpdateDate": "2026-12-11",
+  "totalCommits": 41139,
   "totalSolvedIssues": 114,
   "totalSpeedPoints": 1164,
   "languageStats": {
@@ -11,7 +11,7 @@
     "Swift": 0,
     "Java": 3668,
     "Objective-C": 0,
-    "JavaScript": 8102,
+    "JavaScript": 8118,
     "PHP": 7020,
     "CSS": 4388,
     "HTML": 1711,
@@ -19,8 +19,8 @@
     "Kotlin": 181,
     "C#": 34,
     "Go": 0,
-    "Python": 597,
-    "Vue": 13298,
+    "Python": 602,
+    "Vue": 13310,
     "Hack": 9,
     "Shell": 6,
     "Blade": 2218,
@@ -32,7 +32,7 @@
     "VBA": 4,
     "ShaderLab": 2,
     "HLSL": 0,
-    "Rust": 590
+    "Rust": 617
   },
   "totalRepos": 100,
   "accountCreationYear": 2021,
@@ -312,6 +312,7 @@
     "Kiyoraka/Customer-App",
     "roboshoptech/roboshop-os",
     "Kiyoraka/Cassia-Dental-Care",
-    "OneNonly148/busTracking"
+    "OneNonly148/busTracking",
+    "Kiyoraka/castle-company"
   ]
 }
