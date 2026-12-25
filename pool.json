@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "lastUpdateDate": "2026-12-24",
-  "totalCommits": 42008,
+  "lastUpdateDate": "2026-12-25",
+  "totalCommits": 42082,
   "totalSolvedIssues": 114,
   "totalSpeedPoints": 1164,
   "languageStats": {
@@ -9,18 +9,18 @@
     "Ruby": 0,
     "Batchfile": 52,
     "Swift": 0,
-    "Java": 3725,
+    "Java": 3728,
     "Objective-C": 0,
-    "JavaScript": 8330,
-    "PHP": 7079,
-    "CSS": 4416,
+    "JavaScript": 8343,
+    "PHP": 7090,
+    "CSS": 4417,
     "HTML": 1733,
     "TypeScript": 344,
     "Kotlin": 228,
     "C#": 34,
     "Go": 0,
     "Python": 627,
-    "Vue": 13504,
+    "Vue": 13520,
     "Hack": 9,
     "Shell": 7,
     "Blade": 2220,
@@ -32,7 +32,7 @@
     "VBA": 4,
     "ShaderLab": 2,
     "HLSL": 0,
-    "Rust": 922
+    "Rust": 929
   },
   "totalRepos": 100,
   "accountCreationYear": 2021,
@@ -315,6 +315,8 @@
     "OneNonly148/busTracking",
     "Kiyoraka/castle-company",
     "Kiyoraka/Alice-Belfry",
-    "Kiyoraka/Project-Demo-Outlet-Stock-Ordering-System"
+    "Kiyoraka/Project-Demo-Outlet-Stock-Ordering-System",
+    "Kiyoraka/Project-Indah-Cafe-IMS",
+    "Kiyoraka/Project-Alice-Vitrine"
   ]
 }
