@@ -1,7 +1,7 @@
 {
   "initialized": true,
-  "lastUpdateDate": "2026-12-29",
-  "totalCommits": 42328,
+  "lastUpdateDate": "2026-12-30",
+  "totalCommits": 42373,
   "totalSolvedIssues": 114,
   "totalSpeedPoints": 1164,
   "languageStats": {
@@ -9,18 +9,18 @@
     "Ruby": 0,
     "Batchfile": 52,
     "Swift": 0,
-    "Java": 3728,
+    "Java": 3738,
     "Objective-C": 0,
-    "JavaScript": 8407,
+    "JavaScript": 8423,
     "PHP": 7111,
-    "CSS": 4427,
-    "HTML": 1734,
+    "CSS": 4429,
+    "HTML": 1736,
     "TypeScript": 344,
-    "Kotlin": 228,
+    "Kotlin": 248,
     "C#": 34,
     "Go": 0,
     "Python": 636,
-    "Vue": 13579,
+    "Vue": 13584,
     "Hack": 9,
     "Shell": 8,
     "Blade": 2220,
@@ -317,6 +317,7 @@
     "Kiyoraka/Alice-Belfry",
     "Kiyoraka/Project-Demo-Outlet-Stock-Ordering-System",
     "Kiyoraka/Project-Indah-Cafe-IMS",
-    "Kiyoraka/Project-Alice-Vitrine"
+    "Kiyoraka/Project-Alice-Vitrine",
+    "Kiyoraka/Project-MemoryCore-Castle-Mobile"
   ]
 }
