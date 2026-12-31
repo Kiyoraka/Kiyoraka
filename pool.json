@@ -1,26 +1,26 @@
 {
   "initialized": true,
-  "lastUpdateDate": "2026-12-30",
-  "totalCommits": 42373,
+  "lastUpdateDate": "2026-12-31",
+  "totalCommits": 42566,
   "totalSolvedIssues": 114,
   "totalSpeedPoints": 1164,
   "languageStats": {
-    "Dart": 159,
+    "Dart": 182,
     "Ruby": 0,
     "Batchfile": 52,
     "Swift": 0,
-    "Java": 3738,
+    "Java": 3757,
     "Objective-C": 0,
-    "JavaScript": 8423,
-    "PHP": 7111,
-    "CSS": 4429,
-    "HTML": 1736,
+    "JavaScript": 8469,
+    "PHP": 7125,
+    "CSS": 4430,
+    "HTML": 1738,
     "TypeScript": 344,
-    "Kotlin": 248,
+    "Kotlin": 280,
     "C#": 34,
     "Go": 0,
-    "Python": 636,
-    "Vue": 13584,
+    "Python": 640,
+    "Vue": 13623,
     "Hack": 9,
     "Shell": 8,
     "Blade": 2220,
@@ -32,7 +32,7 @@
     "VBA": 4,
     "ShaderLab": 2,
     "HLSL": 0,
-    "Rust": 1010
+    "Rust": 1051
   },
   "totalRepos": 100,
   "accountCreationYear": 2021,
@@ -318,6 +318,8 @@
     "Kiyoraka/Project-Demo-Outlet-Stock-Ordering-System",
     "Kiyoraka/Project-Indah-Cafe-IMS",
     "Kiyoraka/Project-Alice-Vitrine",
-    "Kiyoraka/Project-MemoryCore-Castle-Mobile"
+    "Kiyoraka/Project-MemoryCore-Castle-Mobile",
+    "roboshoptech/roboskool-edu-drone",
+    "Kiyoraka/castle-report-test"
   ]
 }
